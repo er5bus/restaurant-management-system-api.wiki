@@ -1,1 +1,3 @@
-Welcome to the restaurant-management-system-api wiki!
+# Restaurant management system
+
+A restaurant table is characterized by a number and always has a theoretical maximum capacity and a type. A customer, in reality the one paying the bill, has a name, first name and date of birth and can also have an email address or a phone number (both optional). A ticket concerns a customer, and each ticket has a unique and always entered number, a number of seats and the amount of the bill paid. We did not use the date of the ticket as the primary key, because it is possible to have two tickets generated at exactly the same time. A dish is a starter, a main course or a dessert; and it has a price.
